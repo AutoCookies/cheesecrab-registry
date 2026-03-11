@@ -1,0 +1,28 @@
+{
+    "version": "1.0.0",
+    "last_updated": "2026-03-11T22:47:00Z",
+    "plugins": [
+        {
+            "id": "crabnote",
+            "name": "Crab Note",
+            "description": "Blazing-fast, strictly local, offline-first note-taking with AI skill injection.",
+            "repository": "https://github.com/AutoCookies/crabnote.git",
+            "category": "Productivity",
+            "skills": [
+                "create_note",
+                "search_notes"
+            ]
+        },
+        {
+            "id": "crabcalendar",
+            "name": "Crab Calendar",
+            "description": "Secure, offline-first scheduling and task tracking for you and your agent.",
+            "repository": "https://github.com/AutoCookies/crabcalendar.git",
+            "category": "Organization",
+            "skills": [
+                "schedule_event",
+                "list_events"
+            ]
+        }
+    ]
+}
